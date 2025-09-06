@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  anime-landing:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: anime-landing
+    ports:
+      - "3000:3000"   # typischer Port für Vite; evtl. im package.json prüfen
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev -- --host

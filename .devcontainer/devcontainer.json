@@ -1,0 +1,7 @@
+{
+  "name": "Anime Landing Dev",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "anime-landing",
+  "workspaceFolder": "/app",
+  "remoteUser": "node"
+}
